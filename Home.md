@@ -8,6 +8,7 @@ Welcome to the OpSys wiki!
 
 1. Vastava domeeni DNS- ja e-postiserver(id)
 > Domeeni nimeserverid ns1.google.com, ns2.google.com, ns3.google.com, ns4.google.com
+
 > Domeeni e-postiserver smtp.google.com
 
 ![image](https://github.com/sandisyske/OpSys/assets/120086951/5d3b8144-d183-469b-aecd-3c8bb43b591b)
