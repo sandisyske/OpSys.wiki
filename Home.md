@@ -23,5 +23,3 @@ Welcome to the OpSys wiki!
 ![image](https://github.com/sandisyske/OpSys/assets/120086951/fc243baa-38bf-4116-8ea5-4bc95962aec7)
 
 ![image](https://github.com/sandisyske/OpSys/assets/120086951/6c97fada-46f4-49a6-bf1f-917170455740)
-
-
